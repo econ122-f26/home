@@ -172,7 +172,7 @@ instructor contact info, office hours, tutor sessions, textbooks, and
 
 **Monday** (principal component analysis)
   -   *Reading:* ISL Ch 12.2
-  -   day 21 [slides](slides/day21.html){:target="_blank"}, [activity](https://classroom50.org/econ122-f26/econ122-f26/assignments/day21-activity/accept)
+  -   day 21 [slides](slides/day21.html){:target="_blank"}, [activity](https://classroom50.org/econ122-f26/econ122-f26/assignments/day21-activity/accept), [solutions](activity/sol/day21_activity_sol.html)
   -   [Exam 2 notes](exam2_notes.md) distributed
   -   Final Project introduced — [read the prompt](https://github.com/econ122-templates/finalproject-template){:target="_blank"} (no sign-up needed). Teams of 2 to 4: when you're ready, one person [accepts](https://classroom50.org/econ122-f26/econ122-f26/assignments/finalproject/accept) and creates the group; teammates then either ask to join it there or get added by GitHub username. Due 12/18, team defenses in class 12/09
   -   **reminder:** Problem Set 5 due Monday 11/30
