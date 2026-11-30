@@ -184,7 +184,7 @@ instructor contact info, office hours, tutor sessions, textbooks, and
 
 **Monday** (Team Project 2 team defenses)
   -   in class: team defenses (~5 min per team)
-  -   Team Project 2 debrief and leaderboard reveal
+  -   Team Project 2 [debrief](slides/tp2_debrief.html){:target="_blank"} and leaderboard reveal
   -   **reminder:** Problem Set 5 due today; Midterm 2 in class Wednesday 12/02
 
 **Wednesday** — **Midterm 2, in class.**

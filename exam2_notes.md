@@ -20,18 +20,35 @@
 ## What it covers
 
 **Days 9–21:**
-- Statistical learning
-- Linear regression
-- Classification
-- Logistic regression
-- K-nearest neighbors
-- Cross-validation
-- Decision trees and pruning
-- Bagging and random forests
-- Boosting
-- K-means clustering
-- Hierarchical clustering
-- Principal component analysis
+- **Statistical learning:** training vs. test error; bias and variance, and
+  which way each moves as a model gets more flexible; prediction vs. inference
+- **Linear regression:** reading a coefficient table, including dummy
+  variables and interactions; using a fitted model to make a prediction
+- **Classification:** reading a confusion matrix; the standard error metrics,
+  what each one measures, and when accuracy is misleading; what changing the
+  cutoff does
+- **Logistic regression:** why use it for a Yes/No outcome; interpreting a
+  coefficient in terms of odds
+- **K-nearest neighbors:** how it makes a prediction; what K controls; what
+  you have to do to the data before using it
+- **Cross-validation:** why training error misleads; how k-fold CV works and
+  what it costs; using CV results to choose a model
+- **Decision trees and pruning:** reading a tree and following an
+  observation through it; reading pruning output and choosing a tree size
+- **Bagging, random forests, boosting:** how each one builds and combines its
+  trees; what each tuning parameter controls; why an ensemble can beat a
+  single tree
+- **Clustering (K-means, hierarchical):** what each algorithm does; choosing
+  the number of clusters; reading a dendrogram; why scaling matters
+- **PCA:** what a principal component is; reading loadings; variance
+  explained
+
+The weight is spread fairly evenly across these topics this time. No single
+block dominates, so don't skip any of them.
+
+**Format:** about 10 questions, each with a few short parts. Most parts ask
+you to read output (a table, a tree, a plot) and explain what it means; a
+few ask for a short calculation.
 
 ## How to study
 
