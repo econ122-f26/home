@@ -14,7 +14,7 @@ instructor contact info, office hours, tutor sessions, textbooks, and
 - [Team Project 2](https://classroom50.org/econ122-f26/econ122-f26/assignments/tp2/accept) (due **11/20**, team defenses in class **11/30**)
 - [Problem Set 5](https://classroom50.org/econ122-f26/econ122-f26/assignments/ps5/accept) (due **11/30**)
 - [Midterm 2](exam2_notes.md) (**12/02**)
-- [Final Project](https://classroom50.org/econ122-f26/econ122-f26/assignments/finalproject/accept) (team defenses in class **12/09**, due **12/18**)
+- [Final Project](https://classroom50.org/econ122-f26/econ122-f26/assignments/finalproject/accept) (proposal defenses in class **12/09**, due **12/18**)
 
 ------------------------------------------------------------------------
 ### Week 1 (08/31)
@@ -174,7 +174,7 @@ instructor contact info, office hours, tutor sessions, textbooks, and
   -   *Reading:* ISL Ch 12.2
   -   day 21 [slides](slides/day21.html){:target="_blank"}, [activity](https://classroom50.org/econ122-f26/econ122-f26/assignments/day21-activity/accept), [solutions](activity/sol/day21_activity_sol.html)
   -   [Exam 2 notes](exam2_notes.md) distributed
-  -   Final Project introduced — [read the prompt](https://github.com/econ122-templates/finalproject-template){:target="_blank"} (no sign-up needed). Teams of 2 to 4: when you're ready, one person [accepts](https://classroom50.org/econ122-f26/econ122-f26/assignments/finalproject/accept) and creates the group; teammates then either ask to join it there or get added by GitHub username. Due 12/18, team defenses in class 12/09
+  -   Final Project introduced — [read the prompt](https://github.com/econ122-templates/finalproject-template){:target="_blank"} (no sign-up needed). Teams of 2 to 4: when you're ready, one person [accepts](https://classroom50.org/econ122-f26/econ122-f26/assignments/finalproject/accept) and creates the group; teammates then either ask to join it there or get added by GitHub username. Due 12/18, proposal defenses in class 12/09
   -   **reminder:** Problem Set 5 due Monday 11/30
 
 **Wednesday** — **no class (Thanksgiving Break).**
@@ -194,6 +194,6 @@ instructor contact info, office hours, tutor sessions, textbooks, and
 
 **Monday** — guest speaker: Andreas Aristidou (Netflix)
 
-**Wednesday** (last day of class — Final Project team defenses)
-  -   in class: Final Project team defenses; the class gives feedback
+**Wednesday** (last day of class — Final Project proposal defenses)
+  -   in class: Final Project proposal defenses; the class gives feedback
   -   course evaluations
