@@ -9,7 +9,7 @@
 **Class Schedule:**
 
 - **CM-01:** Mo/We, 09:35 AM - 10:50 AM, BC34
-- **CM-02:** Mo/We, 11:10 AM - 12:25 PM, BC34
+- **CM-02:** Mo/We, 11:00 AM - 12:15 PM, BC34
 
 **Course Tutors:**
 
