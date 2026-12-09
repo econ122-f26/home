@@ -196,4 +196,5 @@ instructor contact info, office hours, tutor sessions, textbooks, and
 
 **Wednesday** (last day of class — Final Project proposal defenses)
   -   in class: Final Project proposal defenses; the class gives feedback
+  -   course wrap-up [slides](slides/day22.html){:target="_blank"}
   -   course evaluations
